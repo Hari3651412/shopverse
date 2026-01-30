@@ -1,6 +1,5 @@
 # ShopVerse – SQL Data Analytics Project
 
-
 <iframe title="shopverse" width="600" height="373.5" src="https://app.powerbi.com/view?r=eyJrIjoiMWM1Y2Y1MDgtMjc5NS00YmYzLTkxZTQtNTg5MDI3OTQ5NDU2IiwidCI6IjM5ZWE5YTk4LWQ5MmEtNDA2NC1iMjNlLWM2MTMwOWRjYjRlMyIsImMiOjF9" frameborder="0" allowFullScreen="true"></iframe>
 
 ## 📌 Project Overview
